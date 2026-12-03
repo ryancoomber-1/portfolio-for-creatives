@@ -35,7 +35,7 @@
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
 
-  <body class="project-3">
+  <body class="project-2">
     <header class="hero-header">
       <ul class="nav-branding">
         <li><a href="work.html" class="custom-navigation">Work</a></li>
@@ -48,24 +48,21 @@
     <div class="project-wrapper">
       <aside class="project-aside">
         <div class="project-info">
-          <h1 class="project-title">PROJECT 3 WHATEVER TITLE THIS IS</h1>
+          <h1 class="project-title">Winston Churchill - Editorial Piece</h1>
           <p class="project-description">
-            Replace with your project description. Highlight your role, the
-            challenges you solved, and your design process.
-          </p>
-          <p class="project-description">
-            <strong>Quick tip:</strong> This is project-3.html. Duplicate it to
-            add more projects and update the navigation arrows.
+            Taking inspiration from a place I love dearly, Chiang Mai, Thailand.
+            I made an illustration showcasing my fond memories of its charming
+            atmosphere and famous dish - Khao Soi.
           </p>
         </div>
         <ul class="project-navigation">
           <li class="arrow">
-            <a href="project-2.html" class="navigation-arrow"
+            <a href="project-1.html" class="navigation-arrow"
               ><i class="fa-sharp fa-solid fa-arrow-left fa-2x"></i
             ></a>
           </li>
           <li class="arrow">
-            <a href="project-1.html" class="navigation-arrow"
+            <a href="project-3.html" class="navigation-arrow"
               ><i class="fa-sharp fa-solid fa-arrow-right fa-2x"></i
             ></a>
           </li>
@@ -73,24 +70,83 @@
       </aside>
       <main class="project-details">
         <figure class="project-image">
-          <object
-            type="image/svg+xml"
-            data="assets/temp/mixed-media-animation-example.svg"
-            class="rounded-large"
-          ></object>
+          <img
+            src="assets/the-inbetween/Head_Website.jpg"
+            width="1920"
+            height="1080"
+            loading="lazy"
+            alt="Describe your project"
+          />
+        </figure>
+        <figure class="project-image">
+          <img
+            src="assets/the-inbetween/Room_Small.jpg"
+            width="1920"
+            height="1080"
+            loading="lazy"
+            alt="Describe your project"
+          />
+        </figure>
+        <figure class="project-image">
+          <img
+            src="assets/the-inbetween/Small_Hands.jpg"
+            width="1920"
+            height="1080"
+            loading="lazy"
+            alt="Describe your project"
+          />
         </figure>
       </main>
     </div>
-    <div class="footer-global-wrapper">
-      <h2>Minimal Footer</h2>
-      <div class="footer-full-width">
+    <ul class="footer-global">
+      <li class="footer-tagline">
+        <h2>Let's Connect!</h2>
+        <p>
+          Feel free to reach out with any questions, collaborations, or just to
+          chat about design.
+        </p>
+      </li>
+
+      <li class="footer-highlights">
+        <h2>Awards & Recognition</h2>
+        <ul class="footer-awards-list">
+          <li class="footer-item">
+            <a href="#">Dean’s List – Year or Term</a>
+          </li>
+          <li class="footer-item">
+            <a href="#">Your Award – Name of Student Award and Year</a>
+          </li>
+          <li class="footer-item">
+            <a href="#">Honourable Mention – Project or Competition Name</a>
+          </li>
+          <li class="footer-item">
+            <a href="#">Other Recognition or Accolade</a>
+          </li>
+        </ul>
+      </li>
+
+      <li class="footer-contact-social">
+        <h2>Contact & Social</h2>
+        <ul class="footer-socials-list">
+          <li class="footer-item"><a href="#">Insta</a></li>
+          <li class="footer-item"><a href="#">LinkedIn</a></li>
+          <li class="footer-item"><a href="#">Behance</a></li>
+        </ul>
+      </li>
+
+      <li class="footer-full-width">
+        <p><a href="#top">Smooth scroll to the top</a></p>
         <p class="footer-fineprint">
-          &copy; 2020-2025. Hand crafted with
+          &copy; <span id="copyright-years">2020-</span>. Hand crafted with
           <span class="heart">❤</span>
           by James Neufeld.
         </p>
-      </div>
-    </div>
+        <script>
+          document.getElementById("copyright-years").textContent +=
+            new Date().getFullYear();
+        </script>
+      </li>
+    </ul>
 
     <div id="myID" class="bottomMenu hide">
       <a href="project-1.html">Previous Project</a>
